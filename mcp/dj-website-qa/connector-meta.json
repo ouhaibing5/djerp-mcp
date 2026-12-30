@@ -1,0 +1,25 @@
+{
+  "name": "鼎尖官网客户问答",
+  "name_zh": "鼎尖官网客户问答",
+  "name_en": "Dingjian Website Q&A",
+  "description": "List, save, and staticize Dingjian official website customer Q&A via uvx.",
+  "description_zh": "查询、保存并静态化鼎尖软件官网客户问答：先查重，再发布，最后触发 staticHtmlNew。",
+  "description_en": "List, save, and staticize Dingjian official website customer Q&A via uvx.",
+  "source": "dj-website-qa",
+  "type": "mcp",
+  "version": "1.2.0",
+  "auth_mode": "token",
+  "minWorkbuddyVersion": "4.23.0",
+  "examples_zh": [
+    "先查一下官网已有哪些客户问答",
+    "发布这条 FAQ 并静态化",
+    "单独触发一下客户问答静态化",
+    "更新已有问答标题和正文"
+  ],
+  "examples_en": [
+    "List existing website Q&A first",
+    "Publish this FAQ and staticize pages",
+    "Trigger Q&A static HTML generation",
+    "Update an existing website Q&A"
+  ]
+}

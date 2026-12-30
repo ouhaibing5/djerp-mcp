@@ -1,0 +1,10 @@
+dist/
+.DS_Store
+*.zip
+!skills/*.zip
+
+.env
+**/.env
+.venv/
+**/__pycache__/
+_tmp_*.json

@@ -1,0 +1,23 @@
+{
+  "name": "八达通慢SQL明细",
+  "name_zh": "八达通慢SQL明细",
+  "name_en": "Badatong Slow SQL Detail",
+  "description": "Query Badatong RDS module slow SQL by date range via Dingjian third-party signed APIs.",
+  "description_zh": "按日期范围查询八达通 RDS 模块慢 SQL（鼎尖第三方签名鉴权，不用 Cookie）。",
+  "description_en": "Query Badatong RDS module slow SQL by date range via Dingjian third-party signed APIs.",
+  "source": "bdt-slow-sql",
+  "type": "mcp",
+  "version": "1.0.0",
+  "auth_mode": "token",
+  "minWorkbuddyVersion": "4.23.0",
+  "examples_zh": [
+    "查一下今天八达通慢 SQL",
+    "11-03 到 11-04 模块慢 SQL Top",
+    "按执行次数排一下慢 SQL"
+  ],
+  "examples_en": [
+    "List Badatong slow SQL for today",
+    "Module slow SQL from 11-03 to 11-04",
+    "Rank slow SQL by execution count"
+  ]
+}

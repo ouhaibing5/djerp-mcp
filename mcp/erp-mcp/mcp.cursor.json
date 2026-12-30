@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "erp": {
+      "url": "http://127.0.0.1:8765/mcp",
+      "timeout": 180000
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "鼎尖ERP房源",
+  "name_zh": "鼎尖ERP房源",
+  "name_en": "Dingjian ERP Property",
+  "description": "Run Dingjian ERP property MCP via uvx: listing sync, images, and community deals.",
+  "description_zh": "通过 uvx 运行鼎尖 ERP 房源 MCP：在售同步、图片与小区历史成交查询。",
+  "description_en": "Run Dingjian ERP property MCP via uvx: listing sync, images, and community deals.",
+  "source": "erp-property",
+  "type": "mcp",
+  "version": "1.0.0",
+  "auth_mode": "token",
+  "minWorkbuddyVersion": "4.23.0",
+  "examples_zh": [
+    "同步一下今天的有效房源",
+    "查一下编号 P000181 的房源",
+    "查海通.曼哈顿商业广场近三年成交",
+    "把这套房的图片拉出来做报告"
+  ],
+  "examples_en": [
+    "Sync today's active listings",
+    "Search listing number P000181",
+    "Show last 3 years of deals for this community",
+    "Fetch listing images for a property report"
+  ]
+}

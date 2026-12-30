@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "erp_property": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["erp-property-mcp"],
+      "timeout": 120000,
+      "env": {
+        "ERP_BASE_URL": "${ERP_BASE_URL}",
+        "ERP_SECRET": "${ERP_SECRET}",
+        "ERP_CU_ID": "${ERP_CU_ID}",
+        "ERP_USER_ID": "${ERP_USER_ID}",
+        "ERP_DC": "${ERP_DC}",
+        "ERP_BUILDING_ROOM_DISPLAY": "${ERP_BUILDING_ROOM_DISPLAY}",
+        "ERP_IMAGE_CDN_BASE": "${ERP_IMAGE_CDN_BASE}"
+      }
+    }
+  }
+}

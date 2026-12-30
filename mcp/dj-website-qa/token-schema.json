@@ -1,0 +1,83 @@
+{
+  "title": "鼎尖官网客户问答对接配置",
+  "title_en": "Dingjian Website Q&A Configuration",
+  "description": "填写鼎尖第三方开放接口凭证。凭证仅保存在本机，不会上传到云端。",
+  "description_en": "Enter Dingjian third-party API credentials. Credentials are stored locally only.",
+  "docUrl": "https://open.workbuddy.cn/docs/connector",
+  "docLabel": "如何配置连接器凭证？",
+  "fields": [
+    {
+      "key": "ERP_BASE_URL",
+      "label": "官网 ERP 接口根地址",
+      "label_en": "ERP Base URL",
+      "type": "text",
+      "required": true,
+      "defaultValue": "https://www.dingjianyun.com/dingjianerp/",
+      "placeholder": "https://www.dingjianyun.com/dingjianerp/",
+      "description": "官网后台环境地址，通常以 /dingjianerp/ 结尾。"
+    },
+    {
+      "key": "ERP_SECRET",
+      "label": "第三方 Secret",
+      "label_en": "ERP Secret",
+      "type": "password",
+      "required": true,
+      "placeholder": "第三方签名密钥",
+      "description": "用于生成 djthirdsign 的 secret。"
+    },
+    {
+      "key": "ERP_CU_ID",
+      "label": "控制单元 CU ID",
+      "label_en": "Control Unit ID",
+      "type": "text",
+      "required": true,
+      "placeholder": "thirdCuId"
+    },
+    {
+      "key": "ERP_USER_ID",
+      "label": "用户 ID",
+      "label_en": "User ID",
+      "type": "text",
+      "required": true,
+      "placeholder": "thirdUserId"
+    },
+    {
+      "key": "ERP_DC",
+      "label": "数据中心 DC",
+      "label_en": "Data Center",
+      "type": "text",
+      "required": true,
+      "placeholder": "例如 dcm_other8*3739"
+    },
+    {
+      "key": "DJ_WEBSITE_PROGRAMA_ITEM_ID",
+      "label": "客户问答栏目 ID",
+      "label_en": "Q&A Column ID",
+      "type": "text",
+      "required": false,
+      "defaultValue": "fa910000-0000-4000-8000-000000000001",
+      "placeholder": "programaItem.id",
+      "description": "官网「客户问答」栏目 ID，一般无需修改。"
+    },
+    {
+      "key": "DJ_WEBSITE_STATICIZE_URL",
+      "label": "静态化触发地址",
+      "label_en": "Staticize URL",
+      "type": "text",
+      "required": false,
+      "defaultValue": "https://www.dingjiansoft.com/staticHtmlNew?scope=khwd&type=website",
+      "placeholder": "https://www.dingjiansoft.com/staticHtmlNew?scope=khwd&type=website",
+      "description": "发布问答后触发静态页面生成的地址。"
+    },
+    {
+      "key": "DJ_WEBSITE_AUTO_STATICIZE",
+      "label": "保存后自动静态化",
+      "label_en": "Auto Staticize After Save",
+      "type": "text",
+      "required": false,
+      "defaultValue": "true",
+      "placeholder": "true 或 false",
+      "description": "status=1 保存成功后是否自动调用静态化接口。"
+    }
+  ]
+}

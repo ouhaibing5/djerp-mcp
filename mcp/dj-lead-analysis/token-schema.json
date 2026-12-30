@@ -1,0 +1,65 @@
+{
+  "title": "鼎尖销售线索分析对接配置",
+  "title_en": "Dingjian Lead Analysis Configuration",
+  "description": "填写鼎尖第三方开放接口凭证（签名鉴权，不用 Cookie）。凭证仅保存在本机。",
+  "description_en": "Enter Dingjian third-party API credentials (signed auth, no Cookie). Stored locally only.",
+  "docUrl": "https://open.workbuddy.cn/docs/connector",
+  "docLabel": "如何配置连接器凭证？",
+  "fields": [
+    {
+      "key": "ERP_BASE_URL",
+      "label": "ERP 接口根地址",
+      "label_en": "ERP Base URL",
+      "type": "text",
+      "required": true,
+      "defaultValue": "https://www.dingjianyun.com/dingjianerp/",
+      "placeholder": "https://www.dingjianyun.com/dingjianerp/",
+      "description": "鼎尖 SaaS 后台地址，通常以 /dingjianerp/ 结尾。"
+    },
+    {
+      "key": "ERP_SECRET",
+      "label": "第三方 Secret / 人员 API 密钥",
+      "label_en": "ERP Secret",
+      "type": "password",
+      "required": true,
+      "placeholder": "personApiSecret 或 thirdSecret",
+      "description": "ERP_AUTH_MODE=personKey 时填人员 API 密钥；tenant 时填加盟客户密钥。"
+    },
+    {
+      "key": "ERP_CU_ID",
+      "label": "控制单元 CU ID",
+      "label_en": "Control Unit ID",
+      "type": "text",
+      "required": true,
+      "defaultValue": "000000000000000000000000000000F",
+      "placeholder": "thirdCuId"
+    },
+    {
+      "key": "ERP_USER_ID",
+      "label": "用户 ID",
+      "label_en": "User ID",
+      "type": "text",
+      "required": true,
+      "placeholder": "thirdUserId"
+    },
+    {
+      "key": "ERP_DC",
+      "label": "数据中心 DC",
+      "label_en": "Data Center",
+      "type": "text",
+      "required": true,
+      "defaultValue": "dataSource_dingjian*DJSF",
+      "placeholder": "dataSource_dingjian*DJSF"
+    },
+    {
+      "key": "ERP_AUTH_MODE",
+      "label": "鉴权模式",
+      "label_en": "Auth Mode",
+      "type": "text",
+      "required": false,
+      "defaultValue": "personKey",
+      "placeholder": "personKey 或 tenant",
+      "description": "personKey=人员密钥（推荐）；tenant=加盟客户密钥（与官网问答相同）。"
+    }
+  ]
+}

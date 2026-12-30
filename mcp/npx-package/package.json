@@ -1,0 +1,36 @@
+{
+  "name": "dingjian-erp-property-mcp",
+  "version": "1.0.0",
+  "description": "Dingjian ERP property MCP server (stdio). Sync listings/deals and query via MCP tools.",
+  "bin": {
+    "dingjian-erp-property-mcp": "./bin/erp-property-mcp.mjs"
+  },
+  "type": "module",
+  "files": [
+    "bin",
+    "vendor",
+    "requirements.txt",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "stdio",
+    "dingjian",
+    "erp",
+    "real-estate",
+    "workbuddy"
+  ],
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/erp-property-mcp"
+  },
+  "scripts": {
+    "sync-vendor": "node ./scripts/sync-vendor.mjs",
+    "prepack": "node ./scripts/sync-vendor.mjs",
+    "start": "node ./bin/erp-property-mcp.mjs"
+  }
+}

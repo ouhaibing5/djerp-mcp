@@ -1,0 +1,72 @@
+{
+  "title": "鼎尖 ERP 对接配置",
+  "title_en": "Dingjian ERP Configuration",
+  "description": "填写鼎尖第三方开放接口凭证。凭证仅保存在本机，不会上传到云端。",
+  "description_en": "Enter Dingjian third-party API credentials. Credentials are stored locally only.",
+  "docUrl": "https://open.workbuddy.cn/docs/connector",
+  "docLabel": "如何配置连接器凭证？",
+  "fields": [
+    {
+      "key": "ERP_BASE_URL",
+      "label": "ERP 接口根地址",
+      "label_en": "ERP Base URL",
+      "type": "text",
+      "required": true,
+      "defaultValue": "https://p.dingjianyun.com/dingjian/",
+      "placeholder": "https://p.dingjianyun.com/dingjian/",
+      "description": "鼎尖环境地址，需以 /dingjian/ 结尾。"
+    },
+    {
+      "key": "ERP_SECRET",
+      "label": "第三方 Secret",
+      "label_en": "ERP Secret",
+      "type": "password",
+      "required": true,
+      "placeholder": "第三方签名密钥",
+      "description": "用于生成 djthirdsign 的 secret。"
+    },
+    {
+      "key": "ERP_CU_ID",
+      "label": "控制单元 CU ID",
+      "label_en": "Control Unit ID",
+      "type": "text",
+      "required": true,
+      "placeholder": "thirdCuId"
+    },
+    {
+      "key": "ERP_USER_ID",
+      "label": "用户 ID",
+      "label_en": "User ID",
+      "type": "text",
+      "required": true,
+      "placeholder": "thirdUserId"
+    },
+    {
+      "key": "ERP_DC",
+      "label": "数据中心 DC",
+      "label_en": "Data Center",
+      "type": "text",
+      "required": true,
+      "placeholder": "例如 dcm_other8*3739"
+    },
+    {
+      "key": "ERP_BUILDING_ROOM_DISPLAY",
+      "label": "楼栋房号展示",
+      "label_en": "Building/Room Display",
+      "type": "text",
+      "required": false,
+      "defaultValue": "mask",
+      "placeholder": "mask 或 show",
+      "description": "在售房源：mask=脱敏（默认），show=明文。成交数据始终脱敏。"
+    },
+    {
+      "key": "ERP_IMAGE_CDN_BASE",
+      "label": "图片 CDN 前缀",
+      "label_en": "Image CDN Base",
+      "type": "text",
+      "required": false,
+      "defaultValue": "https://imgcdn3.dingjianyun.com/images/",
+      "placeholder": "https://imgcdn3.dingjianyun.com/images/"
+    }
+  ]
+}

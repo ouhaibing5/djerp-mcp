@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "bdt_slow_sql": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["bdt-slow-sql-mcp@1.0.0"],
+      "timeout": 180000,
+      "env": {
+        "ERP_BASE_URL": "${ERP_BASE_URL}",
+        "ERP_SECRET": "${ERP_SECRET}",
+        "ERP_CU_ID": "${ERP_CU_ID}",
+        "ERP_USER_ID": "${ERP_USER_ID}",
+        "ERP_DC": "${ERP_DC}",
+        "ERP_AUTH_MODE": "${ERP_AUTH_MODE}",
+        "BDT_RDS_ID": "${BDT_RDS_ID}"
+      }
+    }
+  }
+}

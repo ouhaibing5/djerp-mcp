@@ -1,0 +1,25 @@
+{
+  "name": "鼎尖销售线索分析",
+  "name_zh": "鼎尖销售线索分析",
+  "name_en": "Dingjian SaaS Lead Analysis",
+  "description": "Pull Dingjian SaaS sales leads and follow-ups by period via third-party signed APIs for conversion analysis.",
+  "description_zh": "按周期拉取鼎尖 SaaS 销售线索与跟进记录（第三方签名鉴权），供转化失败原因分析。",
+  "description_en": "Pull Dingjian SaaS sales leads and follow-ups by period via third-party signed APIs for conversion analysis.",
+  "source": "dj-lead-analysis",
+  "type": "mcp",
+  "version": "1.0.0",
+  "auth_mode": "token",
+  "minWorkbuddyVersion": "4.23.0",
+  "examples_zh": [
+    "分析 10 月线索为什么没转化",
+    "拉一下本月新线索和跟进记录",
+    "未成交线索主要卡在哪",
+    "按来源看一下转化差在哪里"
+  ],
+  "examples_en": [
+    "Analyze why October leads did not convert",
+    "Pull this month's leads and follow-ups",
+    "Where are open leads stuck?",
+    "Compare conversion by lead source"
+  ]
+}

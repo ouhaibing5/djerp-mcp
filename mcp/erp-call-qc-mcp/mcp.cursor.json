@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "erp_call_qc": {
+      "command": "uvx",
+      "args": ["erp-call-qc-mcp@1.0.0"],
+      "env": {
+        "ERP_BASE_URL": "https://p.dingjianyun.com/dingjian/",
+        "ERP_SECRET": "YOUR_ERP_SECRET",
+        "ERP_CU_ID": "YOUR_ERP_CU_ID",
+        "ERP_USER_ID": "YOUR_ERP_USER_ID",
+        "ERP_DC": "YOUR_ERP_DC"
+      }
+    }
+  }
+}

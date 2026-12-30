@@ -1,0 +1,25 @@
+{
+  "name": "鼎尖通话质检",
+  "name_zh": "鼎尖通话质检",
+  "name_en": "Dingjian Call QC",
+  "description": "Query Dingjian call recordings with masked phones; SOP SABCD grading and violation pre-scan via uvx.",
+  "description_zh": "查询鼎尖通话录音（号码脱敏），配合 Skill 做盘点电话 SABCD 评级与敏感信息违规质检。",
+  "description_en": "Query Dingjian call recordings with masked phones; SOP SABCD grading and violation pre-scan via uvx.",
+  "source": "erp-call-qc",
+  "type": "mcp",
+  "version": "1.0.0",
+  "auth_mode": "token",
+  "minWorkbuddyVersion": "4.23.0",
+  "examples_zh": [
+    "抽检上周盘点电话，给几通 SABCD 评级",
+    "扫一下有没有业务员在电话里问房东手机号",
+    "查张红最近三天的通话录音",
+    "这通电话有没有引导加微信"
+  ],
+  "examples_en": [
+    "Spot-check last week's listing calls with SABCD grades",
+    "Scan for agents asking landlord phone numbers",
+    "List Zhang Hong's calls in the last 3 days",
+    "Did this call push private WeChat contact"
+  ]
+}
