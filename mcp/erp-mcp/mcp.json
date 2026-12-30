@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "erp": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["erp-mcp@1.0.0"],
+      "timeout": 180000,
+      "env": {
+        "ERP_BASE_URL": "${ERP_BASE_URL}",
+        "ERP_SECRET": "${ERP_SECRET}",
+        "ERP_CU_ID": "${ERP_CU_ID}",
+        "ERP_USER_ID": "${ERP_USER_ID}",
+        "ERP_DC": "${ERP_DC}",
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}

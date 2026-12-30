@@ -14,13 +14,27 @@
 
 技能仍按场景分开：`erp-call-qc`、`erp-integral-stats`。
 
+## 目录
+
+```text
+src/erp_mcp/
+  server.py          # 注册全部 tools
+  transport.py       # HTTP / stdio、请求头
+  config.py          # 共用凭证
+  erp/               # 共用签名和 SaaS 客户端
+  call_qc/           # 通话质检
+  integral/          # 积分
+skills/
+tests/
+```
+
 ## 本地运行
 
 ```bash
 cd mcp/erp-mcp
 python3 -m venv .venv && source .venv/bin/activate
-pip install -e ../erp-call-qc-mcp -e ../erp-integral-mcp -e ".[dev]"
-cp -n .env.example .env   # 或沿用旁边两个包已有的 .env
+pip install -e ".[dev]"
+cp -n .env.example .env
 python -m erp_mcp
 ```
 
@@ -41,4 +55,10 @@ Cursor 配置：
 
 凭证放在服务端 `.env`。如果请求带了 `X-ERP-BASE-URL`、`X-ERP-SECRET`、`X-ERP-CU-ID`、`X-ERP-USER-ID`、`X-ERP-DC`，则按该请求的租户调用 ERP。
 
-WorkBuddy 现有连接器仍可用 `MCP_TRANSPORT=stdio` 走本地进程。等有公网 HTTPS 地址后，再把连接器改成 `streamableHttp`。
+WorkBuddy 本地连接器可用 `MCP_TRANSPORT=stdio`。等有公网 HTTPS 地址后，再把连接器改成 `streamableHttp`。
+
+连接器打包：
+
+```bash
+./scripts/pack-connector.sh
+```

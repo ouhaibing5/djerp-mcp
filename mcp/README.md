@@ -1,4 +1,9 @@
-# MCP — 鼎尖 ERP 房源（Cursor + WorkBuddy / uvx）
+# MCP — 鼎尖 ERP
+
+- `erp-mcp/`：通话质检 + 业务动作积分，Streamable HTTP，见 [erp-mcp/README.md](erp-mcp/README.md)
+- `erp-property-mcp/`：房源查询
+
+以下为房源 MCP（Cursor + WorkBuddy / uvx）说明。
 
 本目录支持：
 
@@ -15,7 +20,8 @@ mcp/
 ├── token-schema.json        # 用户自填 ERP 凭证
 ├── icon.svg
 ├── skills/erp-property-query/SKILL.md
-├── erp-property-mcp/        # Python MCP（发布到 PyPI）
+├── erp-mcp/                 # 通话质检 + 积分，Streamable HTTP
+├── erp-property-mcp/        # 房源 Python MCP（发布到 PyPI）
 ├── scripts/pack-connector.sh
 └── npx-package/             # 已废弃（历史 npx 方案，勿再发布）
 ```

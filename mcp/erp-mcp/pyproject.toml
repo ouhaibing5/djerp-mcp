@@ -9,7 +9,7 @@ description = "鼎尖 ERP Streamable HTTP MCP：通话质检与业务动作积�
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Proprietary" }
-keywords = ["mcp", "dingjian", "erp", "streamable-http"]
+keywords = ["mcp", "dingjian", "erp", "streamable-http", "call-qc", "integral"]
 dependencies = [
     "mcp>=1.2.0",
     "httpx>=0.27.0",

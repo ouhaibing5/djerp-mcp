@@ -5,8 +5,6 @@
 ## 目录
 
 - `mcp/erp-mcp`：通话质检 + 业务动作积分，Streamable HTTP
-- `mcp/erp-call-qc-mcp`：通话质检 MCP
-- `mcp/erp-integral-mcp`：业务动作积分 MCP
 - `mcp/erp-property-mcp`：房源查询 MCP
 - `mcp/skills`：配套 Skill
 
@@ -15,7 +13,7 @@
 ```bash
 cd mcp/erp-mcp
 python3 -m venv .venv && source .venv/bin/activate
-pip install -e ../erp-call-qc-mcp -e ../erp-integral-mcp -e ".[dev]"
+pip install -e ".[dev]"
 cp -n .env.example .env
 python -m erp_mcp
 ```
