@@ -1,6 +1,6 @@
 # erp-mcp
 
-鼎尖 ERP 合并 MCP。对外用 **Streamable HTTP**。通话质检和积分直接调用 SaaS 接口；房源查询同步到服务端 SQLite 缓存后再检索。
+鼎尖 ERP 合并 MCP。对外用 **Streamable HTTP**。通话质检、积分和成交报告直接调用 SaaS 接口；房源查询同步到服务端 SQLite 缓存后再检索。
 
 当前包含：
 
@@ -17,8 +17,9 @@
 | 房源 | `get_erp_listing_status_counts` | `broker/roomListing/listStatus` |
 | 房源 | `get_erp_listing_images` | `broker/listingImage/getRoomImg` |
 | 房源 | `search_erp_deals` | 服务端成交缓存 |
+| 成交 | `search_erp_deal_reports` | `trade/dealReport/getDealBillData` |
 
-技能仍按场景分开：`erp-call-qc`、`erp-integral-stats`、`erp-property-query`。
+技能仍按场景分开：`erp-call-qc`、`erp-integral-stats`、`erp-property-query`、`erp-deal-stats`。
 
 ## 目录
 
@@ -31,6 +32,7 @@ src/erp_mcp/
   call_qc/           # 通话质检
   integral/          # 积分
   property/          # 房源同步、缓存、查询
+  deal/              # 成交报告查询
 skills/
 tests/
 data/listings.db     # 房源/成交缓存，不提交

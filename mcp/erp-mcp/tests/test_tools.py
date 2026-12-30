@@ -18,4 +18,5 @@ def test_combined_server_exposes_all_erp_tools():
         "get_erp_listing_status_counts",
         "get_erp_listing_images",
         "search_erp_deals",
+        "search_erp_deal_reports",
     }

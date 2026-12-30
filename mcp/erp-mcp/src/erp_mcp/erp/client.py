@@ -108,3 +108,7 @@ class ErpClient:
     async def get_deal_list(self, body: dict[str, Any]) -> dict[str, Any]:
         """查询历史成交列表（getDealList，近 N 年由调用方传日期）。"""
         return await self._post("broker/roomListingHistory/getDealList", body)
+
+    async def get_deal_bill_data(self, body: dict[str, Any]) -> dict[str, Any]:
+        """查询成交报告列表（trade/dealReport/getDealBillData）。"""
+        return await self._post("trade/dealReport/getDealBillData", body)

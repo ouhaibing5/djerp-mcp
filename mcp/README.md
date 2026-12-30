@@ -1,6 +1,6 @@
 # MCP — 鼎尖 ERP
 
-- `erp-mcp/`：通话质检 + 业务动作积分 + 房源查询，Streamable HTTP，见 [erp-mcp/README.md](erp-mcp/README.md)
+- `erp-mcp/`：通话质检 + 业务动作积分 + 房源查询 + 成交报告，Streamable HTTP，见 [erp-mcp/README.md](erp-mcp/README.md)
 - `skills/`：配套 Skill
 
 ## 目录结构
@@ -15,7 +15,8 @@ mcp/
 ├── skills/
 │   ├── erp-call-qc/SKILL.md
 │   ├── erp-integral-stats/SKILL.md
-│   └── erp-property-query/SKILL.md
+│   ├── erp-property-query/SKILL.md
+│   └── erp-deal-stats/SKILL.md
 └── npx-package/                  # 已废弃（历史 npx 方案，勿再发布）
 ```
 
