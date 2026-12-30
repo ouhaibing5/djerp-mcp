@@ -38,6 +38,7 @@ class ErpClient:
                 third_user_id=self._settings.erp_user_id,
                 third_dc=self._settings.erp_dc,
                 api_path=api_path,
+                client_id=self._settings.erp_client_id,
             )
             try:
                 async with httpx.AsyncClient(

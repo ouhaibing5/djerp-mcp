@@ -46,7 +46,7 @@ python -m erp_mcp
 }
 ```
 
-需环境变量：`ERP_BASE_URL` / `ERP_SECRET` / `ERP_CU_ID` / `ERP_USER_ID` / `ERP_DC`。多家公司共用时，也可在请求头带 `X-ERP-*`。
+需环境变量：`ERP_BASE_URL` / `ERP_SECRET` / `ERP_CU_ID` / `ERP_USER_ID` / `ERP_DC`，人员密钥再加 `ERP_CLIENT_ID=PERSONKEY`。多家公司共用时，也可在请求头带 `X-ERP-*`，含 `X-ERP-CLIENT-ID`。
 
 ## 上传 WorkBuddy
 

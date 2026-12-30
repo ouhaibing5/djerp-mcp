@@ -11,6 +11,7 @@
         "ERP_CU_ID": "${ERP_CU_ID}",
         "ERP_USER_ID": "${ERP_USER_ID}",
         "ERP_DC": "${ERP_DC}",
+        "ERP_CLIENT_ID": "${ERP_CLIENT_ID}",
         "MCP_TRANSPORT": "stdio"
       }
     }

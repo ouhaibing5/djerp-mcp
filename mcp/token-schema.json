@@ -23,7 +23,7 @@
       "type": "password",
       "required": true,
       "placeholder": "第三方签名密钥",
-      "description": "用于生成 djthirdsign 的 secret。"
+      "description": "用于生成 djthirdsign 的 secret。ERP_CLIENT_ID=PERSONKEY 时填人员 API 密钥。"
     },
     {
       "key": "ERP_CU_ID",
@@ -48,6 +48,16 @@
       "type": "text",
       "required": true,
       "placeholder": "例如 dc_devtest*0303"
+    },
+    {
+      "key": "ERP_CLIENT_ID",
+      "label": "客户端标识",
+      "label_en": "Client ID",
+      "type": "text",
+      "required": false,
+      "defaultValue": "PERSONKEY",
+      "placeholder": "PERSONKEY",
+      "description": "人员密钥鉴权填 PERSONKEY；加盟客户密钥可留空。"
     }
   ]
 }

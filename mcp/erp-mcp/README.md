@@ -63,7 +63,7 @@ Cursor 配置：
 }
 ```
 
-凭证放在服务端 `.env`。如果请求带了 `X-ERP-BASE-URL`、`X-ERP-SECRET`、`X-ERP-CU-ID`、`X-ERP-USER-ID`、`X-ERP-DC`，则按该请求的租户调用 ERP。
+凭证放在服务端 `.env`。如果请求带了 `X-ERP-BASE-URL`、`X-ERP-SECRET`、`X-ERP-CU-ID`、`X-ERP-USER-ID`、`X-ERP-DC`，则按该请求的租户调用 ERP。人员密钥鉴权再带 `X-ERP-CLIENT-ID: PERSONKEY`，服务端会转成 ERP 请求头 `thirdClientId`。
 
 房源缓存默认保留 2 天（`CACHE_KEEP_DAYS`），服务启动、同步完成和每小时会清理过期快照。
 

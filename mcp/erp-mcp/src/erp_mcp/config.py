@@ -45,6 +45,7 @@ class Settings(BaseSettings):
     erp_cu_id: str = Field(alias="ERP_CU_ID")
     erp_user_id: str = Field(alias="ERP_USER_ID")
     erp_dc: str = Field(alias="ERP_DC")
+    erp_client_id: str = Field(default="", alias="ERP_CLIENT_ID")
     erp_timeout_seconds: int = Field(default=60, alias="ERP_TIMEOUT_SECONDS")
     erp_page_delay_seconds: float = Field(default=0.2, alias="ERP_PAGE_DELAY_SECONDS")
     erp_building_room_display: str = Field(
@@ -91,6 +92,9 @@ _HEADER_KEYS = {
     "ERP_USER_ID": "x-erp-user-id",
     "ERP_DC": "x-erp-dc",
 }
+_OPTIONAL_HEADER_KEYS = {
+    "ERP_CLIENT_ID": "x-erp-client-id",
+}
 
 
 def cache_keep_days() -> int:
@@ -126,11 +130,13 @@ def get_settings() -> Settings:
         missing = [key for key, value in overrides.items() if not value]
         if missing:
             raise ValueError("请求头缺少 ERP 凭证: " + ", ".join(missing))
+        client_id = (headers.get(_OPTIONAL_HEADER_KEYS["ERP_CLIENT_ID"]) or "").strip()
         return Settings(
             ERP_BASE_URL=overrides["ERP_BASE_URL"],
             ERP_SECRET=overrides["ERP_SECRET"],
             ERP_CU_ID=overrides["ERP_CU_ID"],
             ERP_USER_ID=overrides["ERP_USER_ID"],
             ERP_DC=overrides["ERP_DC"],
+            ERP_CLIENT_ID=client_id,
         )
     return Settings()  # type: ignore[call-arg]

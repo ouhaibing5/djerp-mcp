@@ -37,8 +37,9 @@ def build_auth_headers(
     third_dc: str,
     api_path: str,
     timestamp_ms: str | None = None,
+    client_id: str | None = None,
 ) -> dict[str, str]:
-    """生成第三方开放接口所需请求头。"""
+    """生成第三方开放接口所需请求头。client_id=PERSONKEY 时走人员密钥。"""
     third_timestamp = timestamp_ms or str(int(time.time() * 1000))
     signature = build_signature(
         secret=secret,
@@ -48,7 +49,7 @@ def build_auth_headers(
         third_dc=third_dc,
         api_path=api_path,
     )
-    return {
+    headers = {
         "thirdtimestamp": third_timestamp,
         "thirdCuId": third_cu_id,
         "thirdUserId": third_user_id,
@@ -57,6 +58,10 @@ def build_auth_headers(
         "content-type": "application/json;charset=UTF-8",
         "accept": "application/json, text/plain, */*",
     }
+    resolved_client_id = (client_id or "").strip()
+    if resolved_client_id:
+        headers["thirdClientId"] = resolved_client_id
+    return headers
 
 
 def require_config(values: Mapping[str, str | None], keys: list[str]) -> None:
