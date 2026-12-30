@@ -4,8 +4,7 @@
 
 ## 目录
 
-- `mcp/erp-mcp`：通话质检 + 业务动作积分，Streamable HTTP
-- `mcp/erp-property-mcp`：房源查询 MCP
+- `mcp/erp-mcp`：通话质检 + 业务动作积分 + 房源查询，Streamable HTTP
 - `mcp/skills`：配套 Skill
 
 ## 本地启动合并 MCP

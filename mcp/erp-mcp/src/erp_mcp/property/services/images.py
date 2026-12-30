@@ -2,10 +2,10 @@ from __future__ import annotations
 
 from typing import Any
 
-from erp_property_mcp.config import Settings
-from erp_property_mcp.db.repository import Repository
-from erp_property_mcp.erp.client import ErpClient
-from erp_property_mcp.mappers import today_shanghai
+from erp_mcp.config import Settings
+from erp_mcp.property.db.repository import Repository
+from erp_mcp.erp.client import ErpClient
+from erp_mcp.property.mappers import today_shanghai
 
 # 鼎尖 imageType → 报告友好标签
 IMAGE_TYPE_LABELS: dict[str, str] = {

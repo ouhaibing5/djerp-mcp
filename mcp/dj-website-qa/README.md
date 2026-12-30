@@ -84,7 +84,7 @@ chmod +x scripts/pack-connector.sh
 
 ## 鉴权
 
-与 `erp-property-mcp` 相同：SHA1 `djthirdsign`，**不使用**浏览器 Cookie / Bearer。  
+与 `erp-mcp` 相同：SHA1 `djthirdsign`，**不使用**浏览器 Cookie / Bearer。  
 接口：`listData` 查询 + `save` 写入 + `staticHtmlNew` 静态化。详见 [`dj-website-qa-mcp/README.md`](dj-website-qa-mcp/README.md)。
 
 WorkBuddy / uvx 需 **≥ 1.2.0**（含自动静态化）。

@@ -4,17 +4,17 @@ import json
 
 import pytest
 
-from erp_property_mcp.config import Settings
-from erp_property_mcp.db.repository import Repository
-from erp_property_mcp.db.schema import open_database
-from erp_property_mcp.desensitize import (
+from erp_mcp.config import Settings
+from erp_mcp.property.db.repository import Repository
+from erp_mcp.property.db.schema import open_database
+from erp_mcp.property.desensitize import (
     apply_building_room_policy,
     mask_building_room_fields,
     normalize_building_room_display,
     resolve_building_room_display,
 )
-from erp_property_mcp.mappers import map_listing_item
-from erp_property_mcp.services.sync import sync_listings
+from erp_mcp.property.mappers import map_listing_item
+from erp_mcp.property.services.sync import sync_listings
 
 from conftest import EXAMPLE_ERP_ENV
 

@@ -94,3 +94,17 @@ class ErpClient:
     async def search_persons(self, body: dict[str, Any]) -> dict[str, Any]:
         """人员 F7：basedata/person/dataPickerData（与积分页员工选择器同源）。"""
         return await self._post(PERSON_PICKER_API, body)
+
+    async def list_status(self, body: dict[str, Any]) -> dict[str, Any]:
+        return await self._post("broker/roomListing/listStatus", body)
+
+    async def list_index_data(self, body: dict[str, Any]) -> dict[str, Any]:
+        return await self._post("broker/roomListing/listIndexData", body)
+
+    async def get_room_img(self, body: dict[str, Any]) -> dict[str, Any]:
+        """按房源 ID 查询实勘/户型等图片（getRoomImg）。"""
+        return await self._post("broker/listingImage/getRoomImg", body)
+
+    async def get_deal_list(self, body: dict[str, Any]) -> dict[str, Any]:
+        """查询历史成交列表（getDealList，近 N 年由调用方传日期）。"""
+        return await self._post("broker/roomListingHistory/getDealList", body)

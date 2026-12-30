@@ -4,11 +4,11 @@ from typing import Any
 
 import pytest
 
-from erp_property_mcp.config import LISTING_SCOPE_SALE, Settings
-from erp_property_mcp.db.repository import Repository
-from erp_property_mcp.db.schema import open_database
-from erp_property_mcp.erp.client import ErpClient
-from erp_property_mcp.services.sync import build_list_request_body, sync_listings
+from erp_mcp.config import LISTING_SCOPE_SALE, Settings
+from erp_mcp.property.db.repository import Repository
+from erp_mcp.property.db.schema import open_database
+from erp_mcp.erp.client import ErpClient
+from erp_mcp.property.services.sync import build_list_request_body, sync_listings
 
 
 class FakeErpClient:
@@ -67,8 +67,8 @@ def repo(tmp_path) -> Repository:
 
 @pytest.mark.asyncio
 async def test_sync_skips_when_today_success(settings: Settings, repo: Repository) -> None:
-    from erp_property_mcp.db.repository import SyncLogRow
-    from erp_property_mcp.mappers import today_shanghai, utc_now_iso
+    from erp_mcp.property.db.repository import SyncLogRow
+    from erp_mcp.property.mappers import today_shanghai, utc_now_iso
 
     biz = today_shanghai()
     for scope in (LISTING_SCOPE_SALE, "deal"):

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# 构建并上传 erp-property-mcp 到 PyPI（需已 pip install build twine，并完成 twine 登录）
+# 构建并上传 erp-mcp 到 PyPI（需已 pip install build twine，并完成 twine 登录）
 set -euo pipefail
-ROOT="$(cd "$(dirname "$0")/../erp-property-mcp" && pwd)"
+ROOT="$(cd "$(dirname "$0")/../erp-mcp" && pwd)"
 cd "${ROOT}"
 rm -rf dist build *.egg-info src/*.egg-info
 python3 -m pip install -U build twine

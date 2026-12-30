@@ -2,9 +2,9 @@
   "name": "鼎尖 ERP",
   "name_zh": "鼎尖 ERP",
   "name_en": "Dingjian ERP",
-  "description": "Query Dingjian ERP call QC and business-action points.",
-  "description_zh": "查询鼎尖 ERP 通话质检与业务动作积分。",
-  "description_en": "Query Dingjian ERP call QC and business-action points.",
+  "description": "Query Dingjian ERP call QC, business-action points, and listings.",
+  "description_zh": "查询鼎尖 ERP 通话质检、业务动作积分与房源。",
+  "description_en": "Query Dingjian ERP call QC, business-action points, and listings.",
   "source": "erp",
   "type": "mcp",
   "version": "1.0.0",
@@ -14,12 +14,20 @@
     "抽检上周盘点电话，给几通 SABCD 评级",
     "扫一下有没有业务员在电话里问房东手机号",
     "查一下本周大家的作业积分排行",
-    "按积分项看看诸葛亮分从哪来"
+    "按积分项看看诸葛亮分从哪来",
+    "同步一下今天的有效房源",
+    "查一下编号 P000181 的房源",
+    "查海通.曼哈顿商业广场近三年成交",
+    "把这套房的图片拉出来做报告"
   ],
   "examples_en": [
     "Spot-check last week's listing calls with SABCD grades",
     "Scan for agents asking landlord phone numbers",
     "Show this week's points leaderboard",
-    "Break down Zhuge Liang's points by action"
+    "Break down Zhuge Liang's points by action",
+    "Sync today's active listings",
+    "Search listing number P000181",
+    "Show last 3 years of deals for this community",
+    "Fetch listing images for a property report"
   ]
 }

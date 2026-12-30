@@ -36,7 +36,7 @@ uvx dj-website-qa-mcp@1.2.0
 
 ## 鉴权说明
 
-与 `erp-property-mcp` 相同，**无需 Bearer Token**：
+与 `erp-mcp` 相同，**无需 Bearer Token**：
 
 | 变量 | 说明 |
 |------|------|

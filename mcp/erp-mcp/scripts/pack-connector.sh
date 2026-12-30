@@ -7,7 +7,7 @@ OUT="${ROOT}/dist/erp-connector.zip"
 STAGE="${ROOT}/dist/staging"
 
 rm -rf "${ROOT}/dist/staging" "${OUT}"
-mkdir -p "${STAGE}/skills/erp-call-qc" "${STAGE}/skills/erp-integral-stats" "${ROOT}/dist"
+mkdir -p "${STAGE}/skills/erp-call-qc" "${STAGE}/skills/erp-integral-stats" "${STAGE}/skills/erp-property-query" "${ROOT}/dist"
 
 cp "${ROOT}/connector-meta.json" "${STAGE}/"
 cp "${ROOT}/mcp.json" "${STAGE}/"
@@ -15,6 +15,7 @@ cp "${ROOT}/token-schema.json" "${STAGE}/"
 cp "${ROOT}/icon.svg" "${STAGE}/"
 cp "${ROOT}/skills/erp-call-qc/SKILL.md" "${STAGE}/skills/erp-call-qc/"
 cp "${ROOT}/skills/erp-integral-stats/SKILL.md" "${STAGE}/skills/erp-integral-stats/"
+cp "${ROOT}/skills/erp-property-query/SKILL.md" "${STAGE}/skills/erp-property-query/"
 
 (
   cd "${STAGE}"

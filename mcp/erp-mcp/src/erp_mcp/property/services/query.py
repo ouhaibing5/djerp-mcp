@@ -3,12 +3,12 @@ from __future__ import annotations
 import json
 from typing import Any
 
-from erp_property_mcp.config import Settings
-from erp_property_mcp.db.repository import Repository
-from erp_property_mcp.desensitize import DEAL_ROOM_FIELDS, MASK_PLACEHOLDER, resolve_building_room_display
-from erp_property_mcp.erp.client import ErpClient
-from erp_property_mcp.mappers import map_deal_item, map_listing_item, today_shanghai
-from erp_property_mcp.services.sync import ensure_deals_synced, ensure_listings_synced
+from erp_mcp.config import Settings
+from erp_mcp.property.db.repository import Repository
+from erp_mcp.property.desensitize import DEAL_ROOM_FIELDS, MASK_PLACEHOLDER, resolve_building_room_display
+from erp_mcp.erp.client import ErpClient
+from erp_mcp.property.mappers import map_deal_item, map_listing_item, today_shanghai
+from erp_mcp.property.services.sync import ensure_deals_synced, ensure_listings_synced
 
 
 async def search_listings(

@@ -1,7 +1,7 @@
 import sqlite3
 from pathlib import Path
 
-from erp_property_mcp.config import DATA_DIR, DB_PATH
+from erp_mcp.config import DATA_DIR, DB_PATH
 
 DDL = """
 CREATE TABLE IF NOT EXISTS listing_cache (

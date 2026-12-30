@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import os
+import threading
+import time
 from collections.abc import Awaitable, Callable
 from contextvars import ContextVar, Token
 from typing import Any
@@ -49,7 +51,31 @@ class CaptureHeadersApp:
             reset_request_headers(token)
 
 
+def _purge_property_cache() -> None:
+    from erp_mcp.property.services.cleanup import purge_stale_cache
+
+    try:
+        purge_stale_cache()
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _start_cleanup_loop() -> None:
+    from erp_mcp.config import cache_clean_interval_seconds
+
+    interval = cache_clean_interval_seconds()
+
+    def _loop() -> None:
+        while True:
+            time.sleep(interval)
+            _purge_property_cache()
+
+    thread = threading.Thread(target=_loop, name="erp-property-cache-clean", daemon=True)
+    thread.start()
+
+
 def run_mcp(mcp: MCPServer, *, default_port: int = 8765) -> None:
+    _purge_property_cache()
     transport = (os.getenv("MCP_TRANSPORT") or "streamable-http").strip().lower()
     if transport == "stdio":
         mcp.run(transport="stdio")
@@ -63,6 +89,7 @@ def run_mcp(mcp: MCPServer, *, default_port: int = 8765) -> None:
     host = os.getenv("MCP_HOST") or "127.0.0.1"
     port = int(os.getenv("MCP_PORT") or default_port)
     path = os.getenv("MCP_PATH") or "/mcp"
+    _start_cleanup_loop()
 
     async def _serve() -> None:
         app = mcp.streamable_http_app(

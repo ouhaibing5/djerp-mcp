@@ -4,11 +4,11 @@ import json
 
 import pytest
 
-from erp_property_mcp.config import Settings
-from erp_property_mcp.db.repository import Repository, SyncLogRow
-from erp_property_mcp.db.schema import open_database
-from erp_property_mcp.mappers import today_shanghai, utc_now_iso
-from erp_property_mcp.services.query import search_listings
+from erp_mcp.config import Settings
+from erp_mcp.property.db.repository import Repository, SyncLogRow
+from erp_mcp.property.db.schema import open_database
+from erp_mcp.property.mappers import today_shanghai, utc_now_iso
+from erp_mcp.property.services.query import search_listings
 
 
 class NoSyncClient:

@@ -371,6 +371,26 @@ class Repository:
         ).fetchall()
         return [_row_to_deal(r) for r in rows], total
 
+    def purge_before(self, cutoff_date: str) -> dict[str, int]:
+        listing = self._conn.execute(
+            "DELETE FROM listing_cache WHERE synced_date < ?",
+            (cutoff_date,),
+        )
+        deal = self._conn.execute(
+            "DELETE FROM deal_cache WHERE synced_date < ?",
+            (cutoff_date,),
+        )
+        log = self._conn.execute(
+            "DELETE FROM listing_sync_log WHERE biz_date < ?",
+            (cutoff_date,),
+        )
+        self._conn.commit()
+        return {
+            "deletedListings": int(listing.rowcount or 0),
+            "deletedDeals": int(deal.rowcount or 0),
+            "deletedSyncLogs": int(log.rowcount or 0),
+        }
+
 
 def _row_to_listing(row: sqlite3.Row) -> ListingRow:
     return ListingRow(

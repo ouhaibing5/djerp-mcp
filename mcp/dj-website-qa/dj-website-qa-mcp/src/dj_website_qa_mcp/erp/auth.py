@@ -1,4 +1,4 @@
-"""鼎尖 ERP 第三方签名鉴权（对齐《第三方接口规范》/ erp-property-mcp）。"""
+"""鼎尖 ERP 第三方签名鉴权（对齐《第三方接口规范》/ erp-mcp）。"""
 
 from __future__ import annotations
 

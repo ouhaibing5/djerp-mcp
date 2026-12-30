@@ -6,12 +6,12 @@ import json
 
 import pytest
 
-from erp_property_mcp.config import LISTING_SCOPE_DEAL, Settings
-from erp_property_mcp.db.repository import Repository
-from erp_property_mcp.db.schema import open_database
-from erp_property_mcp.desensitize import MASK_PLACEHOLDER, mask_deal_room_fields
-from erp_property_mcp.services.query import search_deals
-from erp_property_mcp.services.sync import sync_listings
+from erp_mcp.config import LISTING_SCOPE_DEAL, Settings
+from erp_mcp.property.db.repository import Repository
+from erp_mcp.property.db.schema import open_database
+from erp_mcp.property.desensitize import MASK_PLACEHOLDER, mask_deal_room_fields
+from erp_mcp.property.services.query import search_deals
+from erp_mcp.property.services.sync import sync_listings
 
 from conftest import EXAMPLE_ERP_ENV
 
@@ -125,8 +125,8 @@ async def test_search_deals_by_garden(settings: Settings, repo: Repository) -> N
 
 @pytest.mark.asyncio
 async def test_deal_skip_when_today_success(settings: Settings, repo: Repository) -> None:
-    from erp_property_mcp.db.repository import SyncLogRow
-    from erp_property_mcp.mappers import today_shanghai, utc_now_iso
+    from erp_mcp.property.db.repository import SyncLogRow
+    from erp_mcp.property.mappers import today_shanghai, utc_now_iso
 
     biz = today_shanghai()
     for scope in ("sale", LISTING_SCOPE_DEAL):
@@ -157,8 +157,8 @@ async def test_search_deals_auto_sync_does_not_pull_listings(
     settings: Settings, repo: Repository
 ) -> None:
     """成交查询 auto_sync 只补成交，即使在售未同步也不拉 listIndexData。"""
-    from erp_property_mcp.db.repository import SyncLogRow
-    from erp_property_mcp.mappers import today_shanghai, utc_now_iso
+    from erp_mcp.property.db.repository import SyncLogRow
+    from erp_mcp.property.mappers import today_shanghai, utc_now_iso
 
     biz = today_shanghai()
     repo.upsert_sync_log(
@@ -204,9 +204,9 @@ async def test_search_deals_auto_sync_does_not_pull_listings(
 def test_recover_stale_running_log(settings: Settings, repo: Repository) -> None:
     from datetime import datetime, timedelta, timezone
 
-    from erp_property_mcp.db.repository import SyncLogRow
-    from erp_property_mcp.mappers import today_shanghai
-    from erp_property_mcp.services.sync import recover_stale_running_log
+    from erp_mcp.property.db.repository import SyncLogRow
+    from erp_mcp.property.mappers import today_shanghai
+    from erp_mcp.property.services.sync import recover_stale_running_log
 
     biz = today_shanghai()
     stale_started = (datetime.now(timezone.utc) - timedelta(minutes=20)).isoformat()

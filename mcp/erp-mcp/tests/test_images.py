@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from erp_property_mcp.services.images import build_image_full_url, map_image_item
+from erp_mcp.property.services.images import build_image_full_url, map_image_item
 
 
 def test_build_image_full_url_relative() -> None:

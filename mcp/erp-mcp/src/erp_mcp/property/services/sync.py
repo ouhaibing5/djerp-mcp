@@ -5,7 +5,7 @@ import logging
 from datetime import datetime, timezone
 from typing import Any
 
-from erp_property_mcp.config import (
+from erp_mcp.config import (
     DEAL_HISTORY_YEARS,
     DEAL_LISTING_TYPES,
     DEAL_PAGE_SIZE,
@@ -16,14 +16,14 @@ from erp_property_mcp.config import (
     SYNC_RUNNING_STALE_SECONDS,
     Settings,
 )
-from erp_property_mcp.db.repository import Repository, SyncLogRow
-from erp_property_mcp.desensitize import (
+from erp_mcp.property.db.repository import Repository, SyncLogRow
+from erp_mcp.property.desensitize import (
     apply_building_room_policy,
     mask_deal_room_fields,
     resolve_building_room_display,
 )
-from erp_property_mcp.erp.client import ErpClient
-from erp_property_mcp.mappers import (
+from erp_mcp.erp.client import ErpClient
+from erp_mcp.property.mappers import (
     today_shanghai,
     tomorrow_shanghai,
     utc_now_iso,
